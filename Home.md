@@ -1,7 +1,7 @@
 # Get Started
 Before you start, make sure that the Output Project Type is Windows Application and WPF is enabled: Project > Properties > Application.
 # Program.cs
-### Let's analyze the code:
+### Let's analyze the code
 ```cs
 using GF2D.Core;
 using GF2D;
@@ -21,14 +21,20 @@ namespace Example
     }
 }
 ```
-### 1. Here we define the entry point of our game:
+### 1. Here we define the entry point of our game
 ```cs 
 GameState.main = typeof(Example);
 ```
 You can replace `Example` with your own class.
-### 2. Game window:
+### 2. Game window
 ```cs
 var game = new Game();
 game.ShowDialog();
 ```
 Now we create our window and make sure that our game does not close immediately.
+### 3. Game title
+```cs
+GameState.title = "Example Game";
+```
+Now you can change the game title.
+NOTE! It is recommended to change `GameState` settings before declaring a game variable.
