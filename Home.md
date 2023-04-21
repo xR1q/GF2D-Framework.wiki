@@ -21,7 +21,7 @@ namespace Example
     }
 }
 ```
-### 1. Here we define the entry point of our game
+### 1. Entry point
 ```cs 
 GameState.main = typeof(Example);
 ```
@@ -36,5 +36,7 @@ Now we create our window and make sure that our game does not close immediately.
 ```cs
 GameState.title = "Example Game";
 ```
-Now you can change the game title.
-NOTE! It is recommended to change `GameState` settings before declaring a game variable.
+Now you can change the game title. <br />
+**_NOTE!_** It is recommended to change `GameState` settings before declaring a game variable, otherwise, the game will not see any changes. <br />
+<br />
+_**Start the game!**_
