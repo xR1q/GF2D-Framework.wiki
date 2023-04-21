@@ -68,4 +68,4 @@ Here we will load our sprites into the Sprite Container (SC).
 This method is executed only once and before the Update() method.
 ### 3. Update() and deltaTime
 This method is called every tick. <br />
-Note that you can put float **deltaTime** in the parameters and use it as sync between frames.
+Note that you can put **float deltaTime** in the parameters and use it as sync between frames.
