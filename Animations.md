@@ -29,3 +29,24 @@ new Animation(anim1, "yourAnimName", true, spr1);
 Animation.GetContainer()["yourAnimName"].Play();
 ```
 # SpriteSheet
+```cs
+SpriteSheet sheet1 = new()
+{
+    width = 250,
+    height = 250,
+}; 
+            
+spr1 = new Sprite("wizard_Idle.png", new Box(new Vec2(250, -100), -1, -1), sheet1);
+spr1.SetScale(3, 3);
+
+Anim anim1 = new()
+{
+    duration = 2,
+    speed = 1,
+    loop = true,
+    spriteSheet = spr1.spriteSheet,
+};
+
+new Animation(anim1, "wizard_Idle", false, spr1).Play();
+```
+In `SpriteSheet` struct we specify the size of one frame. Then, in the animation, we use the `spriteSheet` field instead of `contentNames` and specify the corresponding variable in the `Sprite` class in it. **__That's it!__**
