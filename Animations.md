@@ -50,3 +50,4 @@ Anim anim1 = new()
 new Animation(anim1, "wizard_Idle", false, spr1).Play();
 ```
 In `SpriteSheet` struct we specify the size of one frame. When creating a sprite, we also need to specify a spritesheet. Then, in the animation, we use the `spriteSheet` field instead of `contentNames` and specify the corresponding variable in the `Sprite` class. That's it!
+![](https://im2.ezgif.com/tmp/ezgif-2-973ec7cc90.gif)
