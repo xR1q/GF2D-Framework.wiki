@@ -20,7 +20,7 @@ Now we assign a new sprite to the variable in the `Start()` method:
 ```cs
 spr1 = new Sprite("sprite1.png", new Box(new Vec2(250, 0), -1, -1));
 ```
-Here we specify the filename and create a new collider for the sprite. In it, we specify the sprite position using `Vec2` (or x and y) and the collider's size. <br />
+Here we specify the filename and create a new collider for the sprite. In it, we specify the sprite position using `Vec2` <br /> (or x and y) and the collider's size. <br />
 As you can see, I've assigned a negative size to the collider. This will make its size equal to the size of the sprite.
 ### Sprite Movement
 To move the sprite, we need to change its position through the `Update()` method as follows:
