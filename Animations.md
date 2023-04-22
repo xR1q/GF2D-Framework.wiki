@@ -49,4 +49,4 @@ Anim anim1 = new()
 
 new Animation(anim1, "wizard_Idle", false, spr1).Play();
 ```
-In `SpriteSheet` struct we specify the size of one frame. Then, in the animation, we use the `spriteSheet` field instead of `contentNames` and specify the corresponding variable in the `Sprite` class in it. **__That's it!__**
+In `SpriteSheet` struct we specify the size of one frame. Then, in the animation, we use the `spriteSheet` field instead of `contentNames` and specify the corresponding variable in the `Sprite` class in it. That's it!
